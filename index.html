@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Демо jutuarn: рабочие инструменты и маленькие игры, которые можно попробовать прямо в браузере.">
+<meta name="theme-color" content="#fcf5e9">
+<title>демки jutuarn</title>
+<style>
+:root{color-scheme:light;--paper:#fcf5e9;--ink:#372c31;--muted:#665258;--line:#e7d8ce}
+*{box-sizing:border-box}
+body{margin:0;color:var(--ink);background:var(--paper);font:1rem/1.53 ui-rounded,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+main{width:min(100% - 2.25rem,60rem);margin-inline:auto;padding-block:4.5rem 1.5rem}
+header{margin-bottom:2.7rem;max-width:38rem}
+.kicker,.stamp{text-transform:uppercase;letter-spacing:.13em;font-weight:700;font-size:.75rem}
+.kicker{color:#805060;margin:0 0 .45rem}
+h1,h2{font-family:Georgia,"Times New Roman",serif;font-weight:500;line-height:1.04;letter-spacing:-.045em}
+h1{font-size:clamp(3.2rem,9vw,6.35rem);margin:0;text-wrap:balance}
+.lead{margin:.8rem 0 0;color:var(--muted);max-width:34rem;font-size:clamp(1rem,2.1vw,1.18rem)}
+.shelf{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.15rem;list-style:none;padding:0;margin:0}
+.tile{border:1px solid var(--line);border-radius:1.6rem;overflow:hidden;background:#fffaf0;display:grid;grid-template-rows:auto 1fr}
+.pink{--tone:#f7cbd4;--art:#794752}
+.blue{--tone:#c9e0e9;--art:#3f5b69}
+.art{aspect-ratio:2.28;display:grid;place-items:center;position:relative;overflow:hidden;color:var(--art);background:var(--tone)}
+.art svg{width:7.8rem;max-width:45%;height:auto;z-index:1}
+.art::before{content:"";position:absolute;width:15rem;aspect-ratio:1;border-radius:49% 51% 58% 42% / 57% 46% 54% 43%;background:#fffaea99;transform:rotate(-15deg)}
+.info{padding:1.45rem 1.55rem 1.55rem;display:flex;flex-direction:column;align-items:flex-start}
+.stamp{margin:0 0 .52rem;color:var(--art)}
+h2{font-size:clamp(1.85rem,4vw,2.6rem);margin:0}
+.desc{margin:.65rem 0 1.22rem;color:var(--muted);max-width:27rem}
+.open{margin-top:auto;display:inline-flex;align-items:center;min-height:46px;padding:.54rem 1rem;border-radius:2rem;color:#fffaf0;background:var(--ink);font-weight:680;text-decoration:none}
+.open:hover{background:#58434d}
+.open:focus-visible{outline:3px solid #925475;outline-offset:3px}
+footer{border-top:1px solid var(--line);margin-top:2.5rem;padding-top:1rem;color:var(--muted);font-size:.875rem}
+@media(max-width:41rem){main{padding-top:2.55rem}.shelf{grid-template-columns:1fr}header{margin-bottom:1.75rem}.art{aspect-ratio:2.45}.art svg{width:6.5rem}.info{padding:1.15rem 1.2rem 1.25rem}}
+</style>
+</head>
+<body>
+<main>
+<header>
+<p class="kicker">полка с проектами</p>
+<h1>демки jutuarn</h1>
+<p class="lead">рабочие инструменты и маленькие игры. все можно открыть и попробовать без входа</p>
+</header>
+<ul class="shelf" aria-label="Демоверсии">
+<li class="tile pink">
+<div class="art"><svg viewBox="0 0 128 110" fill="none" stroke="currentColor" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="24" y="12" width="69" height="85" rx="8" fill="#fcf5e9" transform="rotate(-8 58 54)"/><path d="M37 33l40-5m-38 19 41-5m-39 19 26-4"/><path d="M66 83l7-15 33-37 10 9-33 38-17 5Z" fill="#f3a5b9"/><path d="M98 41l10 9M73 68l10 10M12 30v12m-6-6h12m87 34v12m-6-6h12"/></svg></div>
+<div class="info"><p class="stamp">рабочий инструмент</p><h2>Правки в ТЗ</h2><p class="desc">превращает комментарии клиента в понятное ТЗ для команды</p><a class="open" href="https://jupiterd-mem.github.io/pravki-v-tz-demo/" aria-label="Открыть демо «Правки в ТЗ»">открыть демо</a></div>
+</li>
+<li class="tile blue">
+<div class="art"><svg viewBox="0 0 128 110" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="21" y="13" width="53" height="81" rx="9" fill="#a8cdda" transform="rotate(-16 47 54)"/><rect x="47" y="16" width="55" height="83" rx="9" fill="#fcf5e9" transform="rotate(13 75 58)"/><path d="M75 41c0 12-5 17-17 17 12 0 17 5 17 17 0-12 5-17 17-17-12 0-17-5-17-17Z" fill="#f7cbd4"/><path d="M104 10v12m-6-6h12m1 72v12m-6-6h12M16 74v12m-6-6h12"/></svg></div>
+<div class="info"><p class="stamp">мини-игра</p><h2>Карта дня для красотуль</h2><p class="desc">выбираешь карту, получаешь предсказание. в колоде 54 мема</p><a class="open" href="./karta-dnya.html" aria-label="Открыть «Карту дня для красотуль»">вытянуть карту</a></div>
+</li>
+</ul>
+<footer>prod by jutuarn</footer>
+</main>
+</body>
+</html>
